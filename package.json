@@ -1,0 +1,22 @@
+{
+  "private": true,
+  "name": "inventario-pyme",
+  "version": "0.1.0",
+  "workspaces": [
+    "domain",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "yarn workspaces foreach -pt run build",
+    "test": "yarn workspaces foreach -pt run test",
+    "start:backend": "node -r ts-node/register apps/backend/src/index.ts"
+  },
+  "main": "index.js",
+  "repository": "https://github.com/MaxiScarpatti/Inventario-pyme.git",
+  "license": "MIT",
+  "packageManager": "yarn@4.12.0",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
